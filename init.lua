@@ -15,6 +15,7 @@ vim.lsp.enable({
     "qmlls6",
     "pyright",
     "bashls",
+    "gopls",
     "cssls",
     "html",
 })
